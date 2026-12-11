@@ -1,0 +1,8 @@
+/node_modules/
+/vendor/
+/js/
+/css/
+/.php-cs-fixer.cache
+/.phpunit.cache/
+/tests/integration/vendor/
+/tests/integration/output/

@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+	<id>nc_advanced_privacy</id>
+	<name>Advanced Privacy</name>
+	<summary>Hide email addresses of accounts in sharing and contacts search</summary>
+	<description><![CDATA[Hides the email addresses of Nextcloud accounts in the sharing dialog, in autocompletion and in the contacts menu, and prevents finding accounts by their email address. Admins can exempt groups.]]></description>
+	<version>0.1.0</version>
+	<licence>AGPL-3.0-or-later</licence>
+	<author mail="roman@lazydevs.net">Roman Teitge</author>
+	<namespace>NcAdvancedPrivacy</namespace>
+	<category>security</category>
+	<dependencies>
+		<nextcloud min-version="35" max-version="35"/>
+	</dependencies>
+	<settings>
+		<admin>OCA\NcAdvancedPrivacy\Settings\Admin</admin>
+	</settings>
+</info>
