@@ -6,3 +6,8 @@
 /.phpunit.cache/
 /tests/integration/vendor/
 /tests/integration/output/
+
+# App signing (never commit keys or certificates)
+*.key
+*.csr
+*.crt
