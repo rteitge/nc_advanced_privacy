@@ -9,6 +9,6 @@ Feature: Admin settings
 
   Scenario: Unknown exempt groups are dropped
     Given hiding email addresses is enabled except for group "nap-does-not-exist"
-    Then the response should contain "\"exemptGroups\":[]"
+    Then the saved exempt groups should be ""
     Given hiding email addresses is enabled except for group "nap-exempt"
-    Then the response should contain "\"exemptGroups\":[\"nap-exempt\"]"
+    Then the saved exempt groups should be "nap-exempt"

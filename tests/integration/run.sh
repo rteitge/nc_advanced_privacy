@@ -53,9 +53,11 @@ restore() {
 		${OCC} config:app:delete ${APP_NAME} exempt_groups > /dev/null
 	fi
 
-	if [ -n "${PHPPID}" ] && ps --pid "${PHPPID}" > /dev/null; then
+	if [ -n "${PHPPID}" ]; then
 		echo '# Stopping PHP webserver'
-		kill "${PHPPID}"
+		# PHP_CLI_SERVER_WORKERS forks worker processes, stop them too
+		pkill -P "${PHPPID}" 2> /dev/null
+		kill "${PHPPID}" 2> /dev/null
 		wait "${PHPPID}" 2> /dev/null
 	fi
 }
@@ -66,4 +68,4 @@ ${OCC} app:enable ${APP_NAME} --force > /dev/null || exit 1
 
 echo "# Running tests against ${TEST_SERVER_URL}"
 # shellcheck disable=SC2086
-vendor/bin/behat --strict --colors -c config/behat.yml $SCENARIO
+vendor/bin/behat --strict --colors --no-interaction -c config/behat.yml $SCENARIO

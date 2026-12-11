@@ -1,6 +1,6 @@
 {
 	"name": "nextcloud/nc_advanced_privacy",
-	"description": "Hide email addresses of accounts in sharing and contacts search",
+	"description": "Add some privacy features, like hiding email addresses of accounts in sharing and contacts search",
 	"type": "project",
 	"license": "AGPL-3.0-or-later",
 	"authors": [
@@ -35,7 +35,8 @@
 		"cs:check": "php-cs-fixer fix --dry-run --diff",
 		"cs:fix": "php-cs-fixer fix",
 		"psalm": "psalm --no-cache --threads=$(nproc)",
-		"test:unit": "phpunit -c tests/phpunit.xml"
+		"test:unit": "phpunit -c tests/phpunit.xml",
+		"test:integration": "tests/integration/run.sh"
 	},
 	"config": {
 		"optimize-autoloader": true,

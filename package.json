@@ -1,5 +1,6 @@
 {
 	"name": "nc_advanced_privacy",
+	"description": "Add some privacy features, like hiding email addresses of accounts in sharing and contacts search",
 	"version": "0.1.0",
 	"private": true,
 	"type": "module",

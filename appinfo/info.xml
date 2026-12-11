@@ -3,8 +3,22 @@
       xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
 	<id>nc_advanced_privacy</id>
 	<name>Advanced Privacy</name>
-	<summary>Hide email addresses of accounts in sharing and contacts search</summary>
-	<description><![CDATA[Hides the email addresses of Nextcloud accounts in the sharing dialog, in autocompletion and in the contacts menu, and prevents finding accounts by their email address. Admins can exempt groups.]]></description>
+	<summary>Add some privacy features, like hiding email addresses of accounts in sharing and contacts search</summary>
+	<summary lang="de">Fügt Funktionen für mehr Privatsphäre hinzu, z. B. das Ausblenden der E-Mail-Adressen von Konten in der Teilen- und Kontaktsuche</summary>
+	<description><![CDATA[Advanced Privacy adds features to Nextcloud that limit which personal data of accounts is visible to other users.
+
+Features:
+
+- **Hide email addresses**: Email addresses of accounts are no longer shown in the sharing dialog, in autocompletion and in the contacts menu, and accounts can no longer be found by their email address. Selected groups can be exempted.
+
+All features are disabled by default and can be enabled by admins in the administration settings.]]></description>
+	<description lang="de"><![CDATA[Advanced Privacy erweitert Nextcloud um Funktionen, die einschränken, welche persönlichen Daten von Konten für andere Benutzer sichtbar sind.
+
+Funktionen:
+
+- **E-Mail-Adressen ausblenden**: E-Mail-Adressen von Konten werden im Teilen-Dialog, in der Autovervollständigung und im Kontakte-Menü nicht mehr angezeigt, und Konten können nicht mehr über ihre E-Mail-Adresse gefunden werden. Ausgewählte Gruppen können ausgenommen werden.
+
+Alle Funktionen sind standardmäßig deaktiviert und können von Administratoren in den Verwaltungseinstellungen aktiviert werden.]]></description>
 	<version>0.1.0</version>
 	<licence>AGPL-3.0-or-later</licence>
 	<author mail="roman@lazydevs.net">Roman Teitge</author>

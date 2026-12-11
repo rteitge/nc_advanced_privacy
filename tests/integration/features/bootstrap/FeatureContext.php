@@ -225,6 +225,17 @@ class FeatureContext implements Context {
 		$this->assertRowsForTestUsers($expected, $actual);
 	}
 
+	/** @param string $groups comma separated, empty for none */
+	#[Then('the saved exempt groups should be :groups')]
+	public function savedExemptGroupsShouldBe(string $groups): void {
+		$this->assertStatusCode(200);
+		Assert::assertSame(
+			$groups === '' ? [] : explode(',', $groups),
+			$this->jsonBody()['exemptGroups'] ?? null,
+			$this->responseBody,
+		);
+	}
+
 	#[Then('the contact should have no email address')]
 	public function contactHasNoEmail(): void {
 		$contact = $this->jsonBody();
